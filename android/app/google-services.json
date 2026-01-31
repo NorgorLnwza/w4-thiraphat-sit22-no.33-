@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "774490070065",
+    "project_id": "w4-33-thiraphat",
+    "storage_bucket": "w4-33-thiraphat.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:774490070065:android:542279165f473462afc910",
+        "android_client_info": {
+          "package_name": "com.example.w4_33_thiraphat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDUq-6PbiS31HthqxkWAI3bsEB-y6CakC4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
